@@ -4,6 +4,12 @@
 [![release](https://img.shields.io/github/v/release/GiorgioRafael/OpenQCY-Desktop?display_name=tag&sort=semver)](https://github.com/GiorgioRafael/OpenQCY-Desktop/releases/latest)
 [![license](https://img.shields.io/github/license/GiorgioRafael/OpenQCY-Desktop)](LICENSE)
 
+<p align="center">
+  <a href="https://buymeacoffee.com/haki27">
+    <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" height="50">
+  </a>
+</p>
+
 ## Download
 
 [![Download for Windows](https://img.shields.io/badge/Download-Windows_11_x64-25c98b?style=for-the-badge&logo=windows11&logoColor=white)](https://github.com/GiorgioRafael/OpenQCY-Desktop/releases/latest/download/OpenQCY-Desktop-Setup.exe)
@@ -89,9 +95,3 @@ OpenQCY Desktop never guesses or brute-forces commands against connected earbuds
 ## License
 
 [MIT](LICENSE)
-
-<p align="center">
-  <a href="https://buymeacoffee.com/haki27">
-    <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" height="50">
-  </a>
-</p>
