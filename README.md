@@ -89,3 +89,9 @@ OpenQCY Desktop never guesses or brute-forces commands against connected earbuds
 ## License
 
 [MIT](LICENSE)
+
+<p align="center">
+  <a href="https://buymeacoffee.com/haki27">
+    <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" height="50">
+  </a>
+</p>
