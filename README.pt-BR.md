@@ -1,6 +1,5 @@
 # OpenQCY Desktop
 
-[![build](https://github.com/GiorgioRafael/OpenQCY-Desktop/actions/workflows/build.yml/badge.svg)](https://github.com/GiorgioRafael/OpenQCY-Desktop/actions/workflows/build.yml)
 [![release](https://img.shields.io/github/v/release/GiorgioRafael/OpenQCY-Desktop?display_name=tag&sort=semver)](https://github.com/GiorgioRafael/OpenQCY-Desktop/releases/latest)
 [![licença](https://img.shields.io/github/license/GiorgioRafael/OpenQCY-Desktop)](LICENSE)
 
@@ -78,7 +77,7 @@ dotnet test tests/OpenQCY.Desktop.Tests.csproj -c Release
 pwsh ./scripts/build-installer.ps1 -Version 0.2.0
 ```
 
-O GitHub Actions gera as duas distribuições. Enviar uma tag semântica como `v0.2.0` publica o instalador, o ZIP portátil e os checksums no GitHub Releases. Consulte o [guia de lançamento](docs/releasing.md), a [arquitetura](docs/architecture.md), a [pesquisa do protocolo](docs/protocol-research.md) e a [linha de base de desempenho](docs/performance.md).
+Consulte o [guia de lançamento](docs/releasing.md), a [arquitetura](docs/architecture.md), a [pesquisa do protocolo](docs/protocol-research.md) e a [linha de base de desempenho](docs/performance.md).
 
 ## Segurança
 
